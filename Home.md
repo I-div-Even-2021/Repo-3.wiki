@@ -4,16 +4,12 @@
 ## Need Statement: INTERACTIVE TOYS 
 
 ## Team members information:
-1. ### Name: Akshay Joshi
-   USN: 01fe20bcs102
-   
-2. ### Name: Preeti Madalli
-   USN: 01fe20bec072
 
-3. ### Name: Sampada Kulkarni
-   USN: 01fe20bec165
+|Name|USN|
+|----|---|
+|Akshay Joshi|01fe20bcs102|   
+|Preeti Madalli|01fe20bec072|
+|Sampada Kulkarni|01fe20bec165|
+|Shravan Hoskoti|01fe20bec181|
 
-4. ### Name: Shravan Hoskoti
-   USN: 01fe20bec181
- 
-
+![](https://newevolutiondesigns.com/images/freebies/robot-wallpaper-2.jpg)
