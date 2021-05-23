@@ -15,4 +15,4 @@
 |7.|What else do you want the toy to do?|It must be able to interact for at least 3 hours on a continuous note.|Constraint|
 |8.|How much do you think the toy should weigh?|Less than 2kg.|Constraint|
 |9.|How about including 3 beeps as an indication to "low battery"?|Yes|Objective|
-|10.|
+|10.|Do you want your toy to be charged via electricity or battery?|Battery|Objective|
