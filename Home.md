@@ -1,9 +1,8 @@
-### Team Information:
+## Team Information:
 
-# Team 3
+### Team 3
 ## Need Statement: INTERACTIVE TOYS 
-
-## Team members information:
+### Team members information:
 
 |Name|USN|
 |----|---|
