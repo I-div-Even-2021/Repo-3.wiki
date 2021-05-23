@@ -3,7 +3,7 @@
 # Team 3
 ## Need Statement: INTERACTIVE TOYS 
 
-Team members information:
+## Team members information:
 1. ### Name: Akshay Joshi
    USN: 01fe20bcs102
    
