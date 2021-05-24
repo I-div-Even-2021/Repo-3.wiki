@@ -53,5 +53,5 @@
 ### references
 Resource and Links
 
-image;https://www.google.com/search?q=nerf+turret+images&rlz=1C1CHBF_enIN954IN954&sxsrf=ALeKk03rfJmNOhKfwtk0AOKuIauYL-5z1w:1621824630243&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj6vuTHp-HwAhWTheYKHTrxBVUQ_AUoAXoECAEQAw&biw=1366&bih=657#imgrc=7KCoEDtylYrrSM|
-materials required and working;https://create.arduino.cc/projecthub/Little_french_kev/bluetooth-nerf-turret-03363b?ref=tag&ref_id=toys&offset=5
+* image;https://www.google.com/search?q=nerf+turret+images&rlz=1C1CHBF_enIN954IN954&sxsrf=ALeKk03rfJmNOhKfwtk0AOKuIauYL-5z1w:1621824630243&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj6vuTHp-HwAhWTheYKHTrxBVUQ_AUoAXoECAEQAw&biw=1366&bih=657#imgrc=7KCoEDtylYrrSM
+* materials required and working;https://create.arduino.cc/projecthub/Little_french_kev/bluetooth-nerf-turret-03363b?ref=tag&ref_id=toys&offset=5
