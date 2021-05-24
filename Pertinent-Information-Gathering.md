@@ -2,43 +2,24 @@
 ![nerf turret](https://hackster.imgix.net/uploads/attachments/1011198/ezgif_com-video-to-gif_800_JuGJst9QGL.gif?auto=compress&gifq=35&w=900&h=675&fit=min&fm=jpg)
 ## Components used
 * Arduino Nano R3
-* ×	1	
-* HC-05 Bluetooth module
-* ×	1	
-* LM2596 buck converter
-* ×	1	
-* MG-90s servos
-* ×	3	
-* type 130 dc motors
-* ×	2	
-* FR207 rectifier diode
-* ×	1	
-* RFP30N06LE mosfet
-* ×	1	
-* 2.1x5.5mm jack plug
-* ×	1	
-* resistors 10kΩ
-* ×	1	
-* resistors 330Ω
-* ×	1	
-* resistors 680Ω
-* ×	1	
-* M2x10 self taping screws
-* ×	30	
-* M5*20 countersunk screw
-* ×	4	
-* dupont connectors
-* ×	15	
-* 1.5mm metal rod
-* ×	1	
-* wires
-* ×	1	
-* heatshrink tubing
-* ×	1	
-* 20mm rubber band
-* ×	1	
+* HC-05 Bluetooth module	
+* LM2596 buck converter	
+* MG-90s servos	
+* type 130 dc motors	
+* FR207 rectifier diode	
+* RFP30N06LE mosfet	
+* 2.1x5.5mm jack plug	
+* resistors 10kΩ	
+* resistors 330Ω	
+* resistors 680Ω	
+* M2x10 self taping screws	
+* M5*20 countersunk screw	
+* dupont connectors	
+* 1.5mm metal rod	
+* wires	
+* heatshrink tubing	
+* 20mm rubber band	
 * 9V power supply (2.5 amps minimum)
-* ×	1
 ## NECESSARY TOOLS AND MACHINES
 1. screwdriver
 1. wire stripper
