@@ -1,4 +1,4 @@
-# Need Statement: INTERACTIVE TOYS 
+# Need Statement: INTERACTIVE TOY
 # Project Title: CHATUR
 ## Team information:
 ### Team 3
