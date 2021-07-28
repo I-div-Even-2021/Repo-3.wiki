@@ -1,8 +1,7 @@
-## Team Information:
-
+# Need Statement: INTERACTIVE TOYS 
+# Project Title: CHATUR
+## Team information:
 ### Team 3
-## Need Statement: INTERACTIVE TOYS 
-### Team members information:
 
 |Name|USN|
 |----|---|
